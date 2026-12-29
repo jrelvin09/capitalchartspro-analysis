@@ -1,0 +1,60 @@
+{
+  "channel": "CapitalCharts",
+  "handle": "@capitalchartspro",
+  "channel_url": "https://www.youtube.com/@capitalchartspro/videos",
+  "captured_at": "2026-12-30",
+  "videos": [
+    {
+      "id": "QqqIaIvjfFw",
+      "title": "His Family Called Trading Gambling (Until He Dominated the World Cup 12 Times)",
+      "url": "https://www.youtube.com/watch?v=QqqIaIvjfFw",
+      "upload_date": "2026-12-29",
+      "duration": "15:57",
+      "views": 8019,
+      "likes": 196,
+      "comments": 10,
+      "word_count": 3155,
+      "transcript_file": "QqqIaIvjfFw.transcript.md",
+      "raw_vtt_file": "raw_vtt/QqqIaIvjfFw.en-orig.vtt"
+    },
+    {
+      "id": "PmU_uhwr-6o",
+      "title": "The Only Orderflow Video You Will Ever Need (Easily Explained)",
+      "url": "https://www.youtube.com/watch?v=PmU_uhwr-6o",
+      "upload_date": "2026-12-28",
+      "duration": "8:35",
+      "views": 35867,
+      "likes": 675,
+      "comments": 20,
+      "word_count": 1689,
+      "transcript_file": "PmU_uhwr-6o.transcript.md",
+      "raw_vtt_file": "raw_vtt/PmU_uhwr-6o.en-orig.vtt"
+    },
+    {
+      "id": "fWefF9pUOuI",
+      "title": "Don't Buy DeepCharts Until You See This New Platform (For FREE)",
+      "url": "https://www.youtube.com/watch?v=fWefF9pUOuI",
+      "upload_date": "2026-12-25",
+      "duration": "9:00",
+      "views": 20469,
+      "likes": 409,
+      "comments": 49,
+      "word_count": 1877,
+      "transcript_file": "fWefF9pUOuI.transcript.md",
+      "raw_vtt_file": "raw_vtt/fWefF9pUOuI.en-orig.vtt"
+    },
+    {
+      "id": "JulrhP0m9xk",
+      "title": "I Let Claude Write My Trading Bot, The Result Shocked Me...",
+      "url": "https://www.youtube.com/watch?v=JulrhP0m9xk",
+      "upload_date": "2026-12-22",
+      "duration": "6:46",
+      "views": 2639,
+      "likes": 64,
+      "comments": 4,
+      "word_count": 1091,
+      "transcript_file": "JulrhP0m9xk.transcript.md",
+      "raw_vtt_file": "raw_vtt/JulrhP0m9xk.en-orig.vtt"
+    }
+  ]
+}
