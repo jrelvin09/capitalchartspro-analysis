@@ -5,11 +5,12 @@ Paket analisis channel YouTube https://www.youtube.com/@capitalchartspro/videos 
 ## Mulai dari mana
 
 1. **`ANALISIS_REVIEW.md`** — ringkasan eksekutif, ringkasan per video, konsep inti, review kritis, skor, relevansi qTV, dan prompt siap pakai untuk ChatGPT.
-2. **`metadata.json`** — metadata video, URL, metrik snapshot, jumlah kata transkrip.
-3. **`transcripts/`** — transkrip per video:
+2. **`ANALISIS_TRIAL.md`** — analisa khusus sesi trial 10 hari + waitlist CapitalCharts: fakta, mekanika funnel, nilai & biaya, hal yang belum diumumkan, review kritis, rencana pemakaian trial, kriteria lanjut/cancel.
+3. **`metadata.json`** — metadata video, URL, metrik snapshot, jumlah kata transkrip.
+4. **`transcripts/`** — transkrip per video:
    - `<id>.transcript.md` — timestamped + plain text + metadata video
    - `<id>.transcript.txt` — teks polos untuk di-upload ke ChatGPT/LLM
-4. **`raw_vtt/`** — subtitle auto asli YouTube (`.en-orig.vtt`).
+5. **`raw_vtt/`** — subtitle auto asli YouTube (`.en-orig.vtt`).
 
 ## Daftar video
 
